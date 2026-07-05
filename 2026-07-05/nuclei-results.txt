@@ -1,0 +1,18 @@
+--- Scanning: https://winkels.torfs.be ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www.samenfittorfs.be ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www.schoenentorfs.be ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www.schoenentorfs.nl ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www.torfs.be ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://www.torfs.nl ---
+flag provided but not defined: -max-time
+

@@ -1,0 +1,6 @@
+403 https://winkels.torfs.be
+200 https://www.samenfittorfs.be
+301 https://www.schoenentorfs.be
+301 https://www.schoenentorfs.nl
+301 https://www.torfs.be
+301 https://www.torfs.nl
